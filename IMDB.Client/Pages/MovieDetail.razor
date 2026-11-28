@@ -1,0 +1,8 @@
+﻿@page "/movie/{Id:guid}"
+
+<h3>MovieDetail ID : @Id</h3>
+
+@code {
+    [Parameter]
+    public Guid Id { get; set; }
+}
