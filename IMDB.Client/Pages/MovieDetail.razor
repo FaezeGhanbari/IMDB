@@ -6,6 +6,7 @@
 <button @onclick="changeColor">
     Change Color
 </button>
+<button @onclick="MakeBig"> Make it Big</button>
 
 @code {
     [Parameter]
@@ -18,4 +19,8 @@
         myCard.CardColor = "green";
     }
 
+    private void MakeBig()
+    {
+        myCard.MakeBig();
+    }
 }
