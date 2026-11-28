@@ -1,0 +1,18 @@
+﻿<div style="height : 100px; width : 100px; background-color : @CardColor">
+
+</div>
+
+@code {
+    private string _cardColor;
+
+    [Parameter]
+    public string CardColor
+    {
+        get => _cardColor;
+        set
+        {
+            _cardColor = value;
+            StateHasChanged();
+        }
+    }
+}
