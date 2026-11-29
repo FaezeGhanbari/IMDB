@@ -1,0 +1,6 @@
+﻿.myfooter {
+    background-color: red;
+    display: flex;
+    height: 5rem !important;
+    width: 100%;
+}
