@@ -1,6 +1,29 @@
-﻿.myheader {
-    background-color: green;
+﻿.my-header {
     display: flex;
-    height: 5rem !important;
-    width: 100%;
+    gap: 1rem;
+    justify-content: space-between;
+    margin  : 1rem;
+    
 }
+.logo{
+    background-color:hsl(50 100% 50%);
+    font-weight:900;
+    padding:.5rem;
+    border-radius:.5rem;
+
+}
+
+.nav-list {
+    display: flex;
+    gap: 16px;
+    flex-direction: row;
+    list-style: none;
+}
+
+a {
+    color: whitesmoke;
+    text-decoration:none;
+}
+    a:hover {
+        color: hsl(50 100% 50%);
+    }
