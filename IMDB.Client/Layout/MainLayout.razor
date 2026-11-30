@@ -1,11 +1,15 @@
 ﻿@using IMDB.Client.Components
 @inherits LayoutComponentBase
 
-<div class="layout">
-    <Header />
-    <div class="layout-body">
-    @Body
-    </div>
+<div class="layout wrapper">
+    <header>
+        <Header/>
+    </header>
+    <body class="body layout">
+        @Body
+    </body>
     
-    <Footer />
+    <footer>
+        <Footer/>
+    </footer>
 </div>

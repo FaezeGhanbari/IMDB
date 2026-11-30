@@ -1,6 +1,25 @@
-﻿.myfooter {
-    background-color: red;
+﻿*{
+    margin:0;
+    padding:0;
+}
+.my-footer {
+    display: grid;
+    gap: 1rem;
+    background-color: whitesmoke;
+    justify-items: center;
+    padding: 3rem;
+}
+
+h2{
+    font-weight:900;
+}
+p{
+    text-align:center;
+}
+
+.icon-list {
+    list-style: none;
     display: flex;
-    height: 5rem !important;
-    width: 100%;
+    gap: 10px;
+    align-items: center;
 }
