@@ -1,0 +1,60 @@
+﻿* {
+    margin: 0;
+}
+
+.movie-card {
+    max-inline-size: 200px;
+    background-color: grey;
+    display: grid;
+    gap: 2px;
+    align-items: center;
+    padding: 1rem;
+    border-radius: .5rem;
+    background-color: hsl(0 0% 10%);
+    box-shadow: 0 0 20px 5px rgb(0 0 0 / .25);
+    margin-block:1rem;
+    color:whitesmoke;
+}
+img {
+    aspect-ratio: auto;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+.movie-banner {
+    width: 208px;
+    height: 292px;
+    background-color: lightgrey;
+    border-radius: 1rem;
+    position: relative;
+    margin-bottom: .5rem;
+    justify-self:center;
+}
+
+.rate {
+    position: absolute;
+    bottom: .8rem;
+    left: 0;
+    background-color: hsl(0 100% 0% / 40%);
+    padding: 2px 16px;
+}
+
+.reactions {
+    display: flex;
+    gap: 10px;
+    justify-self: end;
+}
+i:hover {
+    color: hsl(50 100% 50%);
+}
+.rate::before {
+    content: "";
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    padding-inline: 3px;
+    vertical-align: middle;
+    background-image: url('/icons/star-solid-full Gold.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+}

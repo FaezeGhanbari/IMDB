@@ -1,23 +1,16 @@
 ﻿@page "/"
 @page "/index"
+@using IMDB.Client.Components
 @inject NavigationManager Nav
 
-<PageTitle>Mohaasaan IMDB</PageTitle>
+<PageTitle>IR IMDB</PageTitle>
 
-<h1>Hello, world!</h1>
+<MovieCard/>
 
-Welcome to your new app.
 
-<a href="/movie/8d629561-ac34-457b-8d5d-f5046299d13b">
-    Go to Movies
-</a>
-<br/>
-<button @onclick="handleClick"> Click to see the movie </button>
+
 
 @code
 {
-    private async Task handleClick()
-    {
-        Nav.NavigateTo("/movie/8d629561-1111-0000-8d5d-f5046299d13b");
-    }
+   
 }
