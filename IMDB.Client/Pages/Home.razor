@@ -1,14 +1,25 @@
 ﻿@page "/"
 @page "/index"
+@using IMDB.Client.Abstractions.Repositories
 @using IMDB.Client.Components
+@using IMDB.Client.Models
+
+@inject IMovieRepository movieRepository
 @inject NavigationManager Nav
 
 <PageTitle>IR IMDB</PageTitle>
 <div class="body">
-    <MovieCard />
-    <MovieCard />
-    <MovieCard />
-    <MovieCard />
+    @if (DataList is null)
+    {
+        <h3>Loading ... </h3>
+    }
+    else
+    {
+        @foreach(var movie in DataList)
+        {
+            <MovieCard MovieCardModel="movie"/>
+        }
+    }
 
 </div>
 
@@ -17,5 +28,11 @@
 
 @code
 {
-   
+    private List<MovieCardModel>? DataList;
+
+    protected override async Task OnInitializedAsync()
+    {
+        DataList = await movieRepository.GetAll();
+        await base.OnInitializedAsync();
+    }
 }
