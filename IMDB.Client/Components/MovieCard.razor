@@ -1,15 +1,17 @@
-﻿<div class="movie-card">
+﻿@using IMDB.Client.Models
+<div class="movie-card">
     <div class="movie-banner">
-    <img class="movie-banner" src="/images/antman-and-the-wasp-sm-web.jpg"/>
-    <h5 class="rate">rate</h5>
+        <img class="movie-banner" src="@MovieCardModel.ImageUrl" />
+        <h5 class="rate">@MovieCardModel.Rate</h5>
     </div>
-    <h3>Movie Name</h3>
-    <h4>Year</h4>
+    <h3>@MovieCardModel.MovieName</h3>
+    <h4>@MovieCardModel.Year</h4>
     <div class="reactions">
         <i class="fa-solid fa-thumbs-up"></i>
         <i class="fa-solid fa-thumbs-down"></i>
     </div>
 </div>
 @code {
-
+    [Parameter]
+    public MovieCardModel MovieCardModel { get; set; } = new();
 }
