@@ -2,5 +2,33 @@
     display: flex;
     gap: 1rem;
     flex-wrap:wrap;
-    justify-content:center;
+    justify-content:start;
 }
+.loading {
+    display: flex;
+    margin-block: 10rem;
+    color: whitesmoke;
+    margin-inline: auto;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    color: hsl(50 100% 50%);
+    font-weight:300;
+}
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+.loading::before {
+    content: "";
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background-image: url('/icons/spinner-solid-full.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    animation: spin 1s linear infinite;
+}
+    

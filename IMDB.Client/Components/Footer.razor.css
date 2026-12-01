@@ -23,3 +23,6 @@ p{
     gap: 10px;
     align-items: center;
 }
+i:hover {
+        color: hsl(50 100% 50%);
+}
