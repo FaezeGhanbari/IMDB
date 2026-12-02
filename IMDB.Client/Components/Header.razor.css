@@ -13,6 +13,9 @@
     background-size:contain;
     background-repeat:no-repeat;
 }
+.logo:hover{
+    cursor:pointer;
+}
 .search-bar {
     max-width: 400px;
     width: 100%;
@@ -50,7 +53,9 @@ i {
     right: 0;
     border-radius: 20px 8px 8px 20px;
 }
-
+.fa-magnifying-glass:hover{
+    cursor:pointer;
+}
 
 .search-input::placeholder {
     color: hsl(0 0% 50%);

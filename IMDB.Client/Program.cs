@@ -13,6 +13,5 @@ builder.Services.AddScoped(
     { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) });
 
 builder.Services.AddTransient<IMovieRepository, DummyMovieRepository>();
-//builder.Services.AddTransient<IMovieRepository, MovieRepository>();
 
 await builder.Build().RunAsync();

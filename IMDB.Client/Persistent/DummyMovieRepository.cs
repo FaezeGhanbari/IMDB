@@ -13,7 +13,22 @@ namespace IMDB.Client.Persistent
 
         public async Task<MovieCardModel> GetCard(long id)
         {
-            return _DummyList.Where(x => x.Id == id).First();
+            return _DummyList.FirstOrDefault(x => x.Id == id);
+        }
+
+        public async Task<List<long>> SearchByName(string searchTerm)
+        {
+            if (!string.IsNullOrEmpty(searchTerm))
+            {
+                List<long> MachingIds = _DummyList
+                    .Where(x => x.MovieName.Contains(searchTerm,StringComparison.OrdinalIgnoreCase))
+                    .Select(x => x.Id)
+                    .ToList();
+
+                return MachingIds;
+            }
+            else
+                return new List<long>();
         }
 
         private readonly List<MovieCardModel> _DummyList = [

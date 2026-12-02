@@ -14,4 +14,9 @@ public class MovieRepository : IMovieRepository
     {
         throw new NotImplementedException();
     }
+
+    public Task<List<long>> SearchByName(string searchTerm)
+    {
+        throw new NotImplementedException();
+    }
 }
