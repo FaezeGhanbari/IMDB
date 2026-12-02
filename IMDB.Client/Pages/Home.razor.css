@@ -1,8 +1,8 @@
 ﻿.body {
     display: flex;
-    gap: 1rem;
-    flex-wrap:wrap;
-    justify-content:start;
+        gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: start;
 }
 .loading {
     display: flex;
