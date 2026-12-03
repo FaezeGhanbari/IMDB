@@ -1,12 +1,13 @@
 ﻿@using System.Text.RegularExpressions
 @using IMDB.Client.Contexts
 @using IMDB.Client.Models
-@inject NavigationManager NavManager
 
 <div class="my-header">
-    <div class="logo" @onclick="LogoClick"></div>
+    <a class="logo" href="/" aria-label="Go to home page"></a>
     <div class="search-bar">
-        <i class="fa-solid fa-magnifying-glass" @onclick="SearchClick"></i>
+        <button type="button" class="search-button" aria-label="Search" @onclick="SearchClick">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
         <input type="text"  
            @bind="SearchTerm" 
            @bind:event="oninput" 
@@ -14,7 +15,14 @@
            class="search-input" 
            placeholder="Search Movie..."/>
     </div>
-    <nav class="nav">
+    <button type="button" class="menu-toggle"
+            aria-label="@(isMenuOpen ? "Close menu" : "Open menu")"
+            aria-controls="header-navigation"
+            aria-expanded="@(isMenuOpen ? "true": "false")"
+            @onclick="(() => isMenuOpen = !isMenuOpen)">
+        <i class="fa-solid @(isMenuOpen ? "fa-xmark" : "fa-bars")" aria-hidden="true"></i>
+    </button>
+    <nav class="nav @(isMenuOpen ? "nav-open" : "")" id="header-navigation">
         <ul class="nav-list">
             <li><a href="#">Home</a></li>
             <li><a href="#">Movies</a></li>
@@ -28,6 +36,7 @@
 
 @code 
 {
+    private bool isMenuOpen;
     [CascadingParameter]
     private MovieContext movieContext { get; set; }
 
@@ -52,8 +61,5 @@
         if (e.Key == "Enter")
             await SearchClick();
     }
-    private async Task LogoClick()
-    {
-        NavManager.NavigateTo("/");   
-    }
+    
 }
