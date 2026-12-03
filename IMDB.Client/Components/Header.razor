@@ -1,8 +1,7 @@
 ﻿@using System.Text.RegularExpressions
-@using IMDB.Client.Abstractions.Repositories
+@using IMDB.Client.Contexts
 @using IMDB.Client.Models
 @inject NavigationManager NavManager
-@inject IMovieRepository MovieRepository
 
 <div class="my-header">
     <div class="logo" @onclick="LogoClick"></div>
@@ -29,6 +28,10 @@
 
 @code 
 {
+    [CascadingParameter]
+    private MovieContext movieContext { get; set; }
+
+    private string _preSearchTerm = string.Empty;
     private string _searchTerm = string.Empty;
     private string SearchTerm 
     {
@@ -38,17 +41,10 @@
 
     private async Task SearchClick()
     {
-        List<long> machingIds = await MovieRepository.SearchByName(SearchTerm);
-        List<MovieCardModel> searchResult = new();
+        if (_preSearchTerm == SearchTerm) return;
 
-        foreach(var id in machingIds)
-        {
-            var movie = await MovieRepository.GetCard(id);
-            if(movie != null)
-            {
-                searchResult.Add(movie);
-            }
-        }
+        await movieContext.SearchByName(SearchTerm);
+        _preSearchTerm = SearchTerm;
     }
 
     private async Task HandleKeyPress(KeyboardEventArgs e)

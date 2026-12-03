@@ -7,7 +7,7 @@ namespace IMDB.Client.Persistent
     {
         public async Task<List<MovieCardModel>> GetAll()
         {
-            await Task.Delay(1000);
+            await Task.Delay(1500);
             return _DummyList;
         }
 
@@ -16,19 +16,18 @@ namespace IMDB.Client.Persistent
             return _DummyList.FirstOrDefault(x => x.Id == id);
         }
 
-        public async Task<List<long>> SearchByName(string searchTerm)
+        public async Task<List<MovieCardModel>> SearchByName(string searchTerm)
         {
             if (!string.IsNullOrEmpty(searchTerm))
             {
-                List<long> MachingIds = _DummyList
-                    .Where(x => x.MovieName.Contains(searchTerm,StringComparison.OrdinalIgnoreCase))
-                    .Select(x => x.Id)
+                List<MovieCardModel> MachingIds = _DummyList
+                    .Where(x => x.MovieName.Contains(searchTerm, StringComparison.OrdinalIgnoreCase))
                     .ToList();
 
                 return MachingIds;
             }
             else
-                return new List<long>();
+                return [];
         }
 
         private readonly List<MovieCardModel> _DummyList = [

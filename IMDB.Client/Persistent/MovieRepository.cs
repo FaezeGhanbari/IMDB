@@ -15,7 +15,7 @@ public class MovieRepository : IMovieRepository
         throw new NotImplementedException();
     }
 
-    public Task<List<long>> SearchByName(string searchTerm)
+    public Task<List<MovieCardModel>> SearchByName(string searchTerm)
     {
         throw new NotImplementedException();
     }
