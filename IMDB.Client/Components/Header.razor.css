@@ -118,10 +118,10 @@
         right: 0;
         display: grid;
         grid-template-rows: 0fr;
-        width: min(280px, 100%);
-        margin: 0;
+        width: min(200px, 100%);
         visibility: hidden;
         transition: grid-template-rows 250ms ease, visibility 250ms;
+        z-index: 998;
     }
 
         .nav.nav-open {
@@ -131,6 +131,7 @@
 
     .nav-list {
         min-height: 0;
+        padding-inline:1rem;
         overflow: hidden;
         flex-direction: column;
         gap: 0;
@@ -140,7 +141,7 @@
 
         .nav-list a {
             display: block;
-            padding: 12px 16px;
+            padding-block: 12px;
         }
 }
 

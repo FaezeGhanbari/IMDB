@@ -15,11 +15,11 @@
     flex: 1;
 }
 .layout-header{
-    z-index:10;
+    z-index : 999;
 }
 
 .wrapper {
-    margin-inline: auto;
+/*    margin-inline: auto;*/
     padding-inline: 1rem;
     background-color: hsl(0 0% 10%);
 }

@@ -7,14 +7,15 @@
     gap: 1rem;
     background-color: whitesmoke;
     justify-items: center;
-    padding: 3rem;
+    padding-inline: 1rem;
+    padding-block: 2rem;
 }
 
 h2{
     font-weight:900;
 }
-p{
-    text-align:center;
+p {
+    text-align: justify;
 }
 
 .icon-list {
