@@ -2,11 +2,13 @@
 
 <div class="movie-card">
     <div class="movie-banner">
-        <img class="movie-banner" src="@MovieCardModel.ImageUrl" />
+        <img src="@MovieCardModel.ImageUrl" alt="@MovieCardModel.MovieName"/>
         <h5 class="rate">@MovieCardModel.Rate</h5>
     </div>
-    <h3>@MovieCardModel.MovieName</h3>
-    <h4>@MovieCardModel.Year</h4>
+
+    <h4>@MovieCardModel.MovieName</h4>
+    <h5>@MovieCardModel.Year</h5>
+
     <div class="reactions">
         <i class="fa-solid fa-thumbs-up"></i>
         <i class="fa-solid fa-thumbs-down"></i>
