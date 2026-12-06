@@ -1,26 +1,12 @@
-﻿@* @page "/movie/{Id:guid}"
+﻿@page "/movie/{Id:long}"
 @using IMDB.Client.Components
 
-<h3>MovieDetail ID : @Id</h3>
-<Card @ref="myCard" CardColor="red" />
-<button @onclick="changeColor">
-    Change Color
-</button>
-<button @onclick="MakeBig"> Make it Big</button>
+
+
+
+
+
 
 @code {
-    [Parameter]
-    public Guid Id { get; set; }
 
-    private Card myCard;
-
-    private void changeColor()
-    {
-        myCard.CardColor = "green";
-    }
-
-    private void MakeBig()
-    {
-        myCard.MakeBig();
-    }
-} *@
+}
