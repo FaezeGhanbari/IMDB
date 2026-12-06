@@ -1,6 +1,8 @@
 ﻿@using IMDB.Client.Models
+@inject NavigationManager NavigationManager
 
-<div class="movie-card">
+
+<div class="movie-card" @onclick="GoToMovieDetail">
     <div class="movie-banner">
         <img src="@MovieCardModel.ImageUrl" alt="@MovieCardModel.MovieName"/>
         <h5 class="rate">@MovieCardModel.Rate</h5>
@@ -17,4 +19,9 @@
 @code {
     [Parameter]
     public MovieCardModel MovieCardModel { get; set; } = new();
+
+    private void GoToMovieDetail()
+    {
+        NavigationManager.NavigateTo($"movie/{MovieCardModel.Id}");
+    }
 }

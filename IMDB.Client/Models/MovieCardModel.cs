@@ -1,6 +1,6 @@
 ﻿namespace IMDB.Client.Models;
 
-public record MovieCardModel
+public class MovieCardModel
 {
     public long Id { get; set; }
     public string ImageUrl { get; set; } = string.Empty;

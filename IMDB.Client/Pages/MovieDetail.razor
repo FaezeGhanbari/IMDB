@@ -1,12 +1,35 @@
 ﻿@page "/movie/{Id:long}"
-@using IMDB.Client.Components
+@using IMDB.Client.Contexts
+@using IMDB.Client.Models
 
-
-
-
-
+@if (movieDetailModel != null)
+{
+    <PageTitle>IMDB-@(movieDetailModel.MovieName)</PageTitle>
+    
+}
 
 
 @code {
+
+    [Parameter]
+    public long Id { get; set; }
+
+    [CascadingParameter]
+    private MovieContext movieContext { get; set; }
+
+
+
+    private MovieDetailModel? movieDetailModel;
+    protected override async Task OnInitializedAsync()
+    {
+        var result = await movieContext.GetMovieDetail(Id);
+        if (result.IsSuccess)
+            movieDetailModel = result.Data;
+
+        await base.OnInitializedAsync();
+
+    }
+
+
 
 }

@@ -53,4 +53,27 @@ public class MovieContext
         else
             await GetAll();
     }
+
+
+
+
+    public async Task<Result<MovieDetailModel?>> GetMovieDetail(long id)
+    {
+        try
+        {
+            var movieDetail = await _movieRepository.GetMovieDetail(id);
+
+            if (movieDetail is null)
+            {
+                return Result<MovieDetailModel?>.Failure("Movie not found...");
+            }
+
+            return Result<MovieDetailModel?>.Success(movieDetail);
+        }
+        catch (Exception ex)
+        {
+            return Result<MovieDetailModel?>.Failure(ex.Message);
+        }
+    }
+
 }
