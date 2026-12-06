@@ -65,7 +65,6 @@
 .nav {
     margin-block: auto;
     margin-left: auto;
-    pointer-events: none;
 }
 .nav-list {
     display: flex;
