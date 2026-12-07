@@ -1,0 +1,257 @@
+﻿
+h4 {
+    font-weight:normal;
+}
+
+.movie-detail {
+    display: grid;
+    gap: 1rem;
+    padding:30px 30px 100px 30px;
+    row-gap: 0;
+    justify-items: start;
+    align-items: center;
+    color: whitesmoke;
+    position: relative;
+    isolation: isolate;
+
+
+    grid-template-areas:
+        "movie-image    first-detail        first-detail        first-detail         movie-save"
+        "movie-image    second-detail       second-detail       second-detail        second-detail"
+        "movie-image    movie-description   movie-description   movie-description    movie-description"
+        "movie-image    movie-director      movie-director      movie-director       movie-director"
+        "movie-image    movie-casts         movie-casts         movie-casts          movie-casts"
+        "movie-image    movie-reactions     movie-reactions     movie-reactions      movie-reactions"
+        "movie-image    movie-actions       movie-actions       movie-actions        movie-actions";
+}
+    .movie-detail::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background-image: var(--poster-image);
+        background-size: cover;
+        background-position: center;
+        opacity: 35%;
+    }
+.movie-save {
+    grid-area: movie-save;
+    justify-self: end;
+    padding: 10px;
+    width: 16px;
+    height: 16px;
+    border-radius: 100vw;
+    text-align:center;
+    color: hsl(0 0% 10%);
+    background-color: hsl(50 100% 50%);
+    transition:0.3s;
+    cursor:pointer;
+}
+    .movie-save:hover,
+    .movie-save:focus-visible {
+        color: hsl(50 100% 50%);
+        background-color: hsl(0 0% 10% / 50%);
+        box-shadow: 0 0 10px -3px hsl(50 100% 50% / 65%);
+    }
+.first-detail {
+    grid-area: first-detail;
+    display: flex;
+    gap: 0.5rem;
+    justify-items: start;
+    align-items: center;
+}
+.second-detail {
+    grid-area: second-detail;
+    display: flex;
+    gap: 0.5rem;
+    justify-items: start;
+    align-items: center;
+}
+.movie-image {
+    grid-area: movie-image;
+    max-width: 250px;
+    border-radius:10px;
+}
+
+.movie-name {
+    grid-area:movie-name ;
+}
+
+.movie-year {
+    grid-area:movie-year;
+}
+
+.movie-rate {
+    grid-area: movie-rate;
+    background-color: hsl(0 0% 10% / 50%);
+    border: 1.5px solid hsl(0 0% 100% / 20%);
+    padding: 4px 16px;
+    display: flex;
+    gap:4px;
+    align-items: center;
+    border-radius: 100vw;
+}
+    .movie-rate::before {
+        content: "";
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        background-image: url('/icons/star-solid-full Gold.svg');
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+
+.movie-time {
+    grid-area: movie-time;
+    background-color: hsl(0 0% 10% / 50%);
+    border: 1.5px solid hsl(0 0% 100% / 20%);
+    padding: 4px 16px;
+    display: flex;
+    gap: 4px;
+    align-items: end;
+    border-radius: 100vw;
+}
+    .movie-time::after {
+        content: "min";
+        display: inline-block;
+        font-size: 0.8rem;
+        color: hsl(50 100% 50%);
+    }
+
+.movie-country {
+    grid-area:movie-country;
+}
+    .movie-country h4 {
+        background-color: hsl(0 0% 10% / 50%);
+        border: 1.5px solid hsl(0 0% 100% / 20%);
+        padding: 4px 16px;
+        display: flex;
+        gap: 4px;
+        align-items: center;
+        border-radius: 100vw;
+    }
+
+.movie-genre {
+    grid-area:movie-genre;
+    display:flex;
+    gap:0.5rem;
+}
+    .movie-genre h4 {
+        background-color: hsl(0 0% 10% / 50%);
+        border: 1.5px solid hsl(0 0% 100% / 20%);
+        padding: 4px 16px;
+        display: flex;
+        gap: 4px;
+        align-items: center;
+        border-radius: 100vw;
+    }
+
+.movie-description {
+    grid-area: movie-description;
+}
+
+.movie-director {
+    grid-area:movie-director;
+    display:flex;
+    gap:0.5rem;
+    align-items:center;
+    font-size:1rem;
+    font-weight:bold;
+}
+    .movie-director h4 {
+        background-color: hsl(0 0% 10% / 50%);
+        border: 1.5px solid hsl(0 0% 100% / 20%);
+        padding: 4px 16px;
+        display: flex;
+        gap: 4px;
+        align-items: center;
+        border-radius: 100vw;
+    }
+
+.movie-casts {
+    grid-area: movie-casts;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: bold;
+}
+    .movie-casts h4 {
+        background-color: hsl(0 0% 10% / 50%);
+        border: 1.5px solid hsl(0 0% 100% / 20%);
+        padding: 4px 16px;
+        display: flex;
+        gap: 4px;
+        align-items: center;
+        border-radius: 100vw;
+    }
+
+
+button {
+    color: whitesmoke;
+    background-color: hsl(0 0% 10% / 50%);
+    border: 1.5px solid hsl(0 0% 100% / 20%);
+    padding: 4px 16px;
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    border-radius: 10px;
+    height: 35px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.movie-reactions {
+    grid-area: movie-reactions;
+    display:flex;
+    gap:0.5rem;
+}
+
+.like-button:hover,
+.like-button:focus-visible {
+    color: hsl(50 100% 50%);
+    background-color: hsl(0 0% 10% / 50%);
+    box-shadow: 0 0 10px -3px hsl(50 100% 50% / 65%);
+}
+
+.dislike-button:hover,
+.dislike-button:focus-visible {
+    color: hsl(50 100% 50%);
+    background-color: hsl(0 0% 10% / 50%);
+    box-shadow: 0 0 10px -3px hsl(50 100% 50% / 65%);
+}
+
+.movie-actions {
+    grid-area:movie-actions;
+    display:flex;
+    gap:0.5rem;
+}
+
+
+
+.movie-play {
+    background-color: hsl(50 100% 50%);
+    color:hsl(0 0% 10%);
+}
+    .movie-play:hover,
+    .movie-play:focus-visible {
+        color: hsl(50 100% 50%);
+        background-color: hsl(0 0% 10% / 50%);
+        box-shadow: 0 0 10px -3px hsl(50 100% 50% / 65%);
+    }
+
+.movie-download {
+    background-color: hsl(214 100% 38%);
+}
+    .movie-download:hover,
+    .movie-download:focus-visible {
+        color: hsl(50 100% 50%);
+        background-color: hsl(0 0% 10% / 50%);
+        box-shadow: 0 0 10px -3px hsl(50 100% 50% / 65%);
+    }
+
+.movie-trailer:hover, 
+.movie-trailer:focus-visible {
+    color: hsl(50 100% 50%);
+    box-shadow: 0 0 10px -3px hsl(50 100% 50% / 65%);
+}

@@ -5,6 +5,59 @@
 @if (movieDetailModel != null)
 {
     <PageTitle>IMDB-@(movieDetailModel.MovieName)</PageTitle>
+    <div class="movie-detail" style="@($"--poster-image: url('{movieDetailModel.ImageUrl}')")">
+            <img class="movie-image" src="@movieDetailModel.ImageUrl" alt="@movieDetailModel.MovieName"/>
+            <i class="fa-regular fa-bookmark movie-save"></i>
+            <div class="first-detail">
+                <h2 class="movie-name">@movieDetailModel.MovieName</h2>
+                <h2 class="movie-year">@movieDetailModel.Year</h2>
+           </div>
+            <div class="second-detail">
+                <h4 class="movie-rate">@movieDetailModel.Rate</h4>
+                <h4 class="movie-time">@movieDetailModel.Time</h4>
+                <div class="movie-country"> 
+                    @foreach (var country in movieDetailModel.Country)
+                    {
+                        <h4>@country</h4>
+                    }
+                </div>
+                <div class="movie-genre">
+                    @foreach (var genre in movieDetailModel.Genre)
+                    {
+                        <h4>@genre</h4>
+                    }
+                </div>
+            </div>
+            <p class="movie-description">@movieDetailModel.Description</p>
+            <div class="movie-director">Director: 
+                <h4>@movieDetailModel.Director</h4>
+                </div>
+            <div class="movie-casts"> Casts:
+                @foreach(var casts in movieDetailModel.Casts)
+                {
+                    <h4>@casts</h4>
+                }
+            </div>
+           <div class="movie-reactions">
+               <button type="button" class="like-button">
+                    <i class="fa-solid fa-thumbs-up"></i>Like
+               </button>
+               <button type="button" class="dislike-button">
+                    <i class="fa-solid fa-thumbs-down"></i>DisLike
+               </button>
+           </div>
+           <div class="movie-actions">
+               <button type="button" class="movie-play">
+                    <i class="fa-solid fa-play"></i>Play
+               </button>
+               <button type="button" class="movie-download">
+                    <i class="fa-solid fa-download"></i>Download
+               </button>
+               <button type="button" class="movie-trailer">
+                    <i class="fa-solid fa-clapperboard"></i>Trailer
+               </button>
+           </div>
+    </div>
     
 }
 
