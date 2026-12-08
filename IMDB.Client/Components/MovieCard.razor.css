@@ -3,9 +3,9 @@
 }
 
 .movie-card {
-    max-inline-size: 200px;
+    max-inline-size: 160px;
     display: grid;
-    gap: 4px;
+    gap: 1px;
     grid-template-columns: 1fr;
     align-items: start;
     padding: 1rem;
@@ -15,7 +15,7 @@
     box-shadow: 0 0 20px -3px hsl(50 100% 50% / 10%);
     color: whitesmoke;
     position: relative;
-    cursor:pointer;
+    cursor: pointer;
     transition: transform 0.2s, box-shadow 0.2s;
     transition-timing-function: cubic-bezier(0.44, 0, 0.56, 1);
 }
@@ -27,7 +27,6 @@
 .movie-banner {
     width: 100%;
     aspect-ratio: 2/3;
-    background-color: red;
     border-radius: 8px;
     position: relative;
     margin-bottom: .5rem;

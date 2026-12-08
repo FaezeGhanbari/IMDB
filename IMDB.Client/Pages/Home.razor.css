@@ -2,9 +2,10 @@
 .movie-grid {
     display: grid;
     gap: 1rem;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    justify-items: center;
-    align-items: center; 
+/*    grid-template-columns: repeat(auto-fit, 160px);*/
+    grid-template-columns: repeat(auto-fit, minmax(150px, 190px));
+    justify-items: start;
+    align-items: start; 
 }
 .loading {
     display: flex;
