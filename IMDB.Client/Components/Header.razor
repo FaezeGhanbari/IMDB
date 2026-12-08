@@ -31,10 +31,8 @@
     <nav class="nav @(isMenuOpen ? "nav-open" : "")" id="header-navigation"
          @onclick:stopPropagation="true">
         <ul class="nav-list" @onclick="CloseMenu">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Movies</a></li>
-            <li><a href="#">Series</a></li>
-            <li><a href="#">About</a></li>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about-us">About</a></li>
             <li><a href="#">Contact</a></li>
         </ul>
     </nav>

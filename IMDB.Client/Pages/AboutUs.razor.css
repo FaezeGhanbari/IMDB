@@ -1,0 +1,172 @@
+﻿.root {
+    --clr-Primary: hsl(0 0% 10%);
+    --clr-Secondary: hsl(50 100% 50%);
+}
+.about-us {
+    color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    margin: 0 auto;
+}
+    .about-us > * {
+        width: 100%;
+
+    }
+.imdb-logo {
+    width: 220px;
+    align-self: center;
+}
+.slogan {
+    text-align: center;
+}
+.about-description {
+    text-align: justify;
+    line-height: 1.6;
+    max-width: 800px;
+    align-self: center;
+}
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    width: 100%;
+    margin-block-start: 2rem;
+}
+.feature-items {
+    display: flex;
+    gap: .5rem;
+    flex-direction: column;
+    padding: 16px;
+    margin-block-start: 50px;
+    background-color: hsl(0 0% 15%);
+    border-radius: 10px;
+    align-items: center;
+    position: relative;
+}
+    .feature-items i {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3rem;
+        padding: 8px;
+        width: 70px;
+        height: 70px;
+        background-color: hsl(50 100% 50%);
+        color: hsl(0 0% 10%);
+        border-radius: 100vw;
+        position: absolute;
+        top: -40px;
+        border: solid 10px hsl(0 0% 15%);
+    }
+    .feature-items h3 {
+        padding-block-start: 60px;
+        padding-block-end: 10px;
+        color: hsl(50 100% 50%);
+        font-size:1.1rem;
+    }
+
+.team-border {
+    border: 1px solid hsl(50 100% 50%);
+    border-radius: 10px;
+    position: relative;
+    padding-block-start: 2rem;
+    padding-block-end: 1rem;
+    margin-block-start: 3rem;
+    width: 100%;
+}
+.our-team {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 1rem;
+    padding-inline:1rem;
+}
+.team-title {
+    background-color: hsl(50 100% 50%);
+    color: hsl(0 0% 10%);
+    padding: 8px 30px;
+    border-radius: 100vw;
+    position: absolute;
+    top: -23px;
+    left: 50%; 
+    transform: translateX(-50%);
+    white-space: nowrap;
+    font-size: 1.2rem;
+}
+.team-member {
+    display: flex;
+    gap: .5rem;
+    flex-direction: column;
+    padding: .5rem;
+    background-color: hsl(0 0% 15%);
+    border-radius: 10px;
+    align-items: center;
+}
+    .team-member img {
+        width: 120px;
+        height: 120px; 
+        object-fit: cover;
+        object-position: top;
+        border-radius: 50%; 
+        margin-bottom: 10px;
+        border: 2px solid hsl(50 100% 50% / 20%);
+    }
+    .team-member h2 {
+        color: hsl(50 100% 50%);
+        font-size: 1.2rem;
+        margin: 0;
+    }
+    .team-member h3 {
+        font-weight: normal;
+        font-size: 0.9rem;
+        color: hsl(0 0% 70%);
+        margin: 0;
+    }
+
+
+
+
+
+@media (max-width: 768px) {
+    .about-description {
+        text-align: left;
+    }
+
+
+    .features {
+        margin-block-start: 0;
+    }
+
+    
+    .feature-items i {
+        width: 40px;
+        height: 40px;
+        font-size: 2rem;
+        top: -30px;
+    }
+
+    .feature-items h3 {
+        padding-block-start: 40px;
+        font-size: 1rem;
+        text-align:center;
+    }
+
+    
+    .our-team {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 480px) {
+    .features {
+/*        grid-template-columns: repeat(2, 1fr);*/
+        gap: 0.5rem;    
+    }
+
+    .team-border {
+        padding-inline: 0.5rem;
+
+    }
+}
