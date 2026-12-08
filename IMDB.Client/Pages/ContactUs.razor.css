@@ -1,0 +1,132 @@
+﻿
+.contact-us {
+    color: whitesmoke;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+
+
+.social-info {
+    display:grid;
+    gap:1rem;
+    padding: 1.5rem;
+    padding-inline-start:2.5rem;
+    background-color: hsl(0 0% 15%);
+    border-radius: 10px;
+    border: solid 0.5px hsl(0 0% 25%);
+}
+.info {
+    display:flex;
+    gap:1rem;
+    flex-direction:column;
+    padding: 1.5rem;
+    background-color: hsl(0 0% 15%);
+    border-radius: 10px;
+    border: solid 0.5px hsl(50 100% 50%);
+    position: relative;
+    padding-inline-start:3rem;
+    
+}
+.info i{
+    background-color:hsl(50 100% 50%);
+    color:hsl(0 0% 10%);
+    width:50px;
+    height:50px;
+    text-align:center;
+    align-content:center;
+    font-size:2rem;
+    border-radius:100vw;
+    position:absolute;
+    left:-25px;
+    top:20px;
+}
+.info h3{
+    color:hsl(50 100% 50%);
+}
+
+
+.contact-form {
+    display: flex;
+    gap: .5rem;
+    flex-direction: column;
+    padding: 1.5rem;
+    background-color: hsl(0 0% 15%);
+    border-radius: 10px;
+    border: solid 0.5px hsl(0 0% 25%);
+}
+label{
+    margin-block-start:0.5rem;
+}
+.name-group {
+    display:flex;
+    gap:0.5rem;
+}
+.name {
+    display: flex;
+    gap: .5rem;
+    flex-direction: column;
+    width: 100%;
+}
+input {
+    padding: 8px 44px 8px 12px;
+    background-color: hsl(0 0% 15%);
+    border: 1px solid hsl(0 0% 25%);
+    border-radius: 8px;
+    color: whitesmoke;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+    input:focus-visible {
+        border-color: hsl(50 100% 50%);
+        box-shadow: 0 0 8px hsl(50 100% 50% / 20%);
+    }
+    input::placeholder {
+        font-size: .8rem;
+    }
+textarea {
+    padding: 8px 44px 8px 12px;
+    background-color: hsl(0 0% 15%);
+    border: 1px solid hsl(0 0% 25%);
+    border-radius: 8px;
+    color: whitesmoke;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+    textarea:focus-visible {
+        border-color: hsl(50 100% 50%);
+        box-shadow: 0 0 8px hsl(50 100% 50% / 20%);
+    }
+    textarea::placeholder {
+        font-size: .8rem;
+    }
+button {
+    padding: 8px 44px 8px 12px;
+    border: 1px solid hsl(0 0% 25%);
+    background-color: hsl(50 100% 50%);
+    color: hsl(0 0% 10%);
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor:pointer;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+    button:hover {
+        background-color: hsl(0 0% 10%);
+        color: hsl(50 100% 50%);
+    }
+
+
+
+
+
+@media(max-width:1150px){
+    .name-group {
+        flex-wrap: wrap;
+    }
+}
